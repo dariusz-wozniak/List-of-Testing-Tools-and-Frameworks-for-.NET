@@ -251,6 +251,7 @@ Testing system UI (Win32, WinForms, UWP, etc.), embedded, mobile apps
 | [Gatling](https://gatling.io/)
 | [JMEter DSL .NET](https://abstracta.github.io/jmeter-dotnet-dsl/) |
 | [k6](https://k6.io/)
+| [MiniPerf](https://github.com/MaxoPerf/miniperf) | Runs NUnit and xUnit assemblies, API and browser tests under load from YAML
 | [NBomber](https://nbomber.com/) |
 | [Netling](https://github.com/hallatore/Netling) |
 | [West Wind WebSurge](https://websurge.west-wind.com/)
